@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Rating Component</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+ 
+  <div class="container" id="ratingContainer">
+
+   
+    <div class="stars" id="starsContainer"></div>
+
+    
+    <h1 class="title">How did we do?</h1>
+    <p class="desc">
+      Please let us know how we did with your support request. 
+      All feedback is appreciated to help us improve our offering!
+    </p>
+
+    
+    <div class="rating-buttons">
+      <button class="rating-button" onclick="showStars(1)">1</button>
+      <button class="rating-button" onclick="showStars(2)">2</button>
+      <button class="rating-button" onclick="showStars(3)">3</button>
+      <button class="rating-button" onclick="showStars(4)">4</button>
+      <button class="rating-button" onclick="showStars(5)">5</button>
+    </div>
+
+    
+    <div class="submit-state">
+      <button class="btn" onclick="submitRating()">Submit</button>
+    </div>
+  </div>
+
+  
+  <div class="container hidden" id="thankContainer">
+    <img class="pic" src="images/illustration-thank-you.svg" alt="Thank You">
+    
+    <div class="rating-display">
+      <p>You selected <span id="selectedRating">0</span> out of 5</p>
+    </div>
+
+    <h1 class="thank-you-title">Thank you!</h1>
+    <p class="thank-you-message">
+      We appreciate you taking the time to give a rating. 
+      If you ever need more support, don’t hesitate to get in touch!
+    </p>
+  </div>
+
+  <script src="scripts/order.js"></script>
+</body>
+</html>

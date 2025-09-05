@@ -1,0 +1,84 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:hsl(216, 12%, 8%);
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background:  hsl(213, 19%, 18%);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    max-width: 500px;
+    width: 25%;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.8rem 10rem;
+    font-size: 15px;
+    color: white;
+    background-color: hsl(25, 97%, 53%);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.btn:hover {
+    background-color: white;
+    color: black;
+}
+
+.rating-button {
+    padding: 0.5rem 1rem;
+    margin: 0.2rem;
+    font-size: 15px;
+    border: none;
+    border-radius: 50%;
+    background:hsl(217, 12%, 63%);
+    color: hsl(216, 12%, 8%);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.rating-button:hover {
+    background:hsl(25, 97%, 53%);
+}
+
+.stars {
+    display: flex;
+    margin-top: 20px;
+    justify-content: flex-start;
+}
+
+.thank-you-title, .thank-you-message {
+    color: white;
+    font-size: 15px;
+}
+
+.rating-display {
+    background: hsl(217, 12%, 63%);
+    padding: 5px 10px;
+    border-radius: 12px;
+    color: hsl(25, 97%, 53%);
+    margin: 10px 0;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 95vw;
+    }
+    .btn {
+        padding: 0.8rem 2rem;
+    }
+}
